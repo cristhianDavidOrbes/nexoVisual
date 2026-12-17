@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 215" width="320" height="215" role="img" aria-labelledby="title desc">
+  <title id="title">Recibe tus piezas</title>
+  <desc id="desc">Un avión de papel deja una estela de película y aparece una marca verde de entrega.</desc>
+  <style>
+    @keyframes glide { 0%,100% { transform:none } 46% { transform:translate(7px,-5px) rotate(1deg) } }
+    @keyframes sail { 0%,100% { transform:none } 46% { transform:rotate(-6deg) } }
+    @keyframes seal { 0%,28%,55%,100% {transform:none} 33% {transform:scale(.93)} 41% {transform:scale(1.1) rotate(-10deg)} }
+    @keyframes wink { 0%,100% { transform:none } 50% { transform:rotate(22deg) scale(.76) } }
+    @keyframes breeze { 0%,100% { transform:translateX(3px) } 50% { transform:translateX(-5px) } }
+    .plane { transform-origin:165px 92px; animation:glide 3.8s ease-in-out infinite }
+    .film { transform-origin:145px 115px; animation:sail 3.8s ease-in-out infinite }
+    .seal { transform-origin:236px 148px; animation:seal 3.8s ease-in-out infinite }
+    .wink { transform-origin:113px 32px; animation:wink 2s ease-in-out infinite }
+    .wind { animation:breeze 2.1s ease-in-out infinite }
+    @media (prefers-reduced-motion:reduce) { .plane,.film,.seal,.wink,.wind { animation:none } }
+  </style>
+  <g fill="none" stroke="#071c45" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
+    <g class="wind">
+      <path d="m32 80 48-16M24 96l17-5m12-4 10-3M72 111l25-9"/>
+    </g>
+    <path class="wink" d="M113 11q3 17 18 21-15 3-18 21-2-18-18-21 16-4 18-21Z" fill="#ffcf25" stroke-width="4"/>
+    <circle cx="68" cy="38" r="4" fill="#071c45" stroke="none"/>
+    <circle cx="259" cy="92" r="3.5" fill="#071c45" stroke="none"/>
+    <path d="M282 59q1 13 12 16-11 2-12 16-2-14-13-16 11-3 13-16Z" fill="#ff1268" stroke-width="3.5"/>
+    <g class="film">
+      <path d="M18.4 127.3A88 88 0 0 0 185.7 133.1L144.4 118A44 44 0 0 1 60.7 115.1Z" fill="#071c45"/>
+      <g stroke-width="25" stroke-linecap="butt">
+        <path d="M40.4 124A66 66 0 0 0 66 157.7" stroke="#ffcf25"/>
+        <path d="M70.5 160.4A66 66 0 0 0 111.4 168.5" stroke="#ff1268"/>
+        <path d="M116.2 167.7A66 66 0 0 0 151 148.3" stroke="#49c7ff"/>
+        <path d="M154.6 144.1A66 66 0 0 0 164.5 127" stroke="#ffcf25"/>
+      </g>
+      <g stroke="#fffaf0" stroke-width="4.2" stroke-linecap="butt">
+        <path d="M23.5 127.2l2.0 5.7M27.5 137.6l2.7 5.4M32.8 147.3l3.4 5.0M39.3 156.3l4.0 4.5M47.0 164.3l4.6 3.9M55.7 171.3l5.1 3.2M65.2 177.0l5.4 2.5M75.4 181.3l5.7 1.8M86.1 184.3l5.9 1.0M97.1 185.8l6.0 0.2M108.2 185.9l6.0 -0.6M119.2 184.5l5.8 -1.4M129.9 181.6l5.6 -2.2M140.2 177.3l5.3 -2.9M149.8 171.6l4.8 -3.6M158.5 164.8l4.3 -4.2M166.2 156.8l3.7 -4.7M172.9 147.9l3.1 -5.2M178.2 138.2l2.3 -5.5"/>
+        <path d="M55.8 116.4l1.8 5.2M59.8 126.3l2.9 4.7M65.9 135.1l3.8 4.0M73.8 142.4l4.6 3.0M83.0 147.8l5.1 2.0M93.2 151.1l5.4 0.8M103.9 152.1l5.5 -0.4M114.5 150.7l5.3 -1.6M124.6 147.1l4.8 -2.7M133.7 141.3l4.1 -3.7M141.3 133.7l3.2 -4.5M147.0 124.7l2.1 -5.1"/>
+      </g>
+      <path d="m87 157 9 8-11 4Z" stroke="#fffaf0" fill="#fffaf0" stroke-width="2.5"/>
+      <path d="m51 136 2 3m4 5 2 2m71 17 8-5" stroke="#fffaf0" stroke-width="3.5"/>
+    </g>
+    <g class="plane">
+      <path d="m78 86 196-65-58 136-55-28-39 29 5-48Z" fill="#071c45" stroke-width="5"/>
+      <path d="M76 81 274 20 212 151 158 124 122 153 126 106Z" fill="#49c7ff" stroke-width="5"/>
+      <path d="m126 106-50-25 198-61Z" fill="#fffaf0"/>
+      <path d="m126 106-4 47 30-43L274 20Z" fill="#1779ca"/>
+      <path d="m122 153 30-43 26 10Z" fill="#ff1268"/>
+      <path d="m147 113 127-93-62 131Z" fill="#49c7ff"/>
+      <path d="m167 111 53-40m11-8 5-4" stroke="#fffaf0" stroke-width="5"/>
+      <path d="m205 137-28-17" stroke="#1779ca" stroke-width="5"/>
+      <path d="m109 80 40-12" stroke-width="3.5"/>
+    </g>
+    <g class="seal">
+      <circle cx="239" cy="153" r="40" fill="#071c45"/>
+      <circle cx="236" cy="148" r="40" fill="#fffaf0"/>
+      <circle cx="236" cy="148" r="33.5" fill="#a9ed8b" stroke="none"/>
+      <path d="M211 140q4-11 14-15" stroke="#fffaf0" stroke-width="4.5"/>
+      <path d="m219 149 12 12 22-26" stroke-width="10"/>
+    </g>
+    <path d="m282 118 9-6m-4 20 12-3M182 173l-8 10m14-2-3 11"/>
+  </g>
+</svg>
